@@ -1,0 +1,280 @@
+{
+  "sidebar": {
+    "download_report": "Télécharger le rapport",
+    "current_workspace": "Espace de travail actuel",
+    "all_workspaces": "Tous les espaces de travail",
+    "logout": "Se déconnecter",
+    "generating": "Génération..."
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "tasks": "Tâches",
+    "members": "Membres",
+    "settings": "Paramètres",
+    "projects": "Projets"
+  },
+  "projects": {
+    "label": "Projets",
+    "success": "Projet supprimé avec succès",
+    "error": "Une erreur s’est produite",
+    "error_occurred": "Erreur lors de la récupération des projets",
+    "no_projects": "Il n’y a pas encore de projets dans cet espace.",
+    "create_project": "Créer un projet",
+    "view": "Voir le projet",
+    "delete": "Supprimer le projet",
+    "confirm_delete_title": "Supprimer le projet",
+    "confirm_delete_description": "Êtes-vous sûr de vouloir supprimer {{name}} ? Cette action est irréversible.",
+    "confirm_delete_button": "Supprimer",
+    "cancel": "Annuler",
+    "more": "Plus",
+    "loading": "Chargement..."
+  },
+  "workspace": {
+    "label": "Espaces de travail",
+    "no_selected": "Aucun espace sélectionné",
+    "free": "Gratuit",
+    "add": "Ajouter un espace"
+  },
+  "workspace_form": {
+    "title": "Configurer votre espace d'équipe",
+    "description": "Organisez vos comités et équipes de réponse dans des espaces dédiés",
+    "name_label": "Nom de l'espace de travail",
+    "name_placeholder": "Équipe d'intervention d'urgence",
+    "name_description": "C'est le nom de votre comité ou équipe.",
+    "name_required": "Le nom de l'espace est requis",
+    "description_label": "Description de l'espace",
+    "description_placeholder": "Décrivez le rôle de votre comité ou équipe ici",
+    "description_description": "Décrivez votre espace pour que votre équipe comprenne son objectif",
+    "optional": "Optionnel",
+    "create_button": "Créer l'espace",
+    "error_title": "Erreur"
+  },
+  "edit_workspace_form": {
+    "title": "Modifier l'espace de travail",
+    "name_label": "Nom de l'espace de travail",
+    "name_placeholder": "Équipe d'intervention d'urgence",
+    "name_required": "Le nom de l'espace est requis",
+    "description_label": "Description de l'espace",
+    "description_placeholder": "Décrivez le rôle de votre comité ici",
+    "description_optional": "Optionnel",
+    "update_button": "Mettre à jour",
+    "error_title": "Erreur"
+  },
+  "analytics": {
+    "total_tasks": "Total des tâches",
+    "overdue_tasks": "Tâches en retard",
+    "completed_tasks": "Tâches complétées"
+  },
+  "breadcrumb": {
+    "dashboard": "Tableau de bord",
+    "project": "Projet",
+    "settings": "Paramètres",
+    "tasks": "Tâches",
+    "members": "Membres"
+  },
+  "delete_workspace_form": {
+    "title": "Supprimer l'espace de travail",
+    "description": "Supprimer un espace est permanent et irréversible. Toutes les données associées seront supprimées.",
+    "delete_button": "Supprimer l'espace",
+    "confirm_title": "Supprimer l'espace {{name}}",
+    "confirm_description": "Êtes-vous sûr de vouloir supprimer ? Cette action est irréversible.",
+    "confirm_button": "Supprimer",
+    "cancel_button": "Annuler",
+    "error_title": "Erreur"
+  },
+  "members": {
+    "title": "Membres",
+    "loading": "Chargement...",
+    "no_roles": "Aucun rôle trouvé.",
+    "role_select_placeholder": "Sélectionner un nouveau rôle...",
+    "admin_description": "Peut voir, créer et modifier les tâches et projets et gérer les paramètres.",
+    "member_description": "Peut uniquement voir et modifier ses propres tâches.",
+    "success_change_role": "Rôle du membre modifié avec succès",
+    "error_change_role": "Erreur lors du changement du rôle du membre",
+    "button_change_role": "Changer le rôle"
+  },
+  "inviteMembersTitle": "Inviter des membres à vous rejoindre",
+  "inviteMembersDescription": "Toute personne ayant le lien d'invitation peut rejoindre cet espace gratuit. Vous pouvez également le désactiver et créer un nouveau lien à tout moment.",
+  "copied": "Copié",
+  "inviteUrlCopied": "URL d'invitation copiée dans le presse-papiers",
+  "link": "Lien",
+  "joined": "Rejoint",
+  "unknownDate": "Date inconnue",
+  "noMembers": "Aucun membre trouvé dans cet espace.",
+  "avatarAlt": "Avatar de l'utilisateur",
+  "projects_form": {
+    "create_title": "Créer un projet",
+    "create_description": "Organiser et gérer les tâches, ressources et collaboration d'équipe",
+    "select_emoji": "Sélectionner un emoji",
+    "name_label": "Titre du projet",
+    "name_placeholder": "Urgence",
+    "name_required": "Le titre du projet est requis",
+    "description_label": "Description du projet",
+    "description_placeholder": "Description du projet",
+    "optional": "Optionnel",
+    "create_button": "Créer",
+    "success_title": "Succès",
+    "success_description": "Projet créé avec succès",
+    "error_title": "Erreur"
+  },
+  "project_form": {
+    "create_title": "Créer un projet",
+    "create_description": "Organiser et gérer les tâches, ressources et collaboration d'équipe",
+    "edit_title": "Modifier le projet",
+    "edit_description": "Mettre à jour les détails du projet pour affiner la gestion des tâches",
+    "select_emoji": "Sélectionner un emoji",
+    "name_label": "Titre du projet",
+    "name_placeholder": "Urgence",
+    "name_required": "Le titre du projet est requis",
+    "description_label": "Description du projet",
+    "description_placeholder": "Description du projet",
+    "optional": "Optionnel",
+    "create_button": "Créer",
+    "update_button": "Mettre à jour",
+    "success_create": "Projet créé avec succès",
+    "success_update": "Projet mis à jour avec succès",
+    "error_create": "Erreur lors de la création du projet",
+    "error_update": "Erreur lors de la mise à jour du projet"
+  },
+  "editProjectForm": {
+    "header": "Modifier le projet",
+    "description": "Mettre à jour les détails du projet pour affiner la gestion des tâches",
+    "select_emoji": "Sélectionner un emoji",
+    "project_title": "Titre du projet",
+    "project_title_placeholder": "Entrez le titre du projet",
+    "project_description": "Description du projet",
+    "project_description_placeholder": "Entrez la description du projet",
+    "optional": "Optionnel",
+    "update_button": "Mettre à jour",
+    "success_title": "Succès",
+    "error_title": "Erreur",
+    "project_title_required": "Le titre du projet est requis"
+  },
+  "projectAnalytics": {
+    "totalTasks": "Total des tâches du projet",
+    "overdueTasks": "Tâches en retard du projet",
+    "completedTasks": "Tâches terminées du projet"
+  },
+  "recentProjects": {
+    "noProjects": "Aucun projet créé pour le moment",
+    "createdBy": "Créé par"
+  },
+  "createTask": {
+    "title": "Créer une tâche",
+    "subtitle": "Organiser les tâches, assigner les membres et gérer les projets d'intervention",
+    "taskTitle": "Titre de la tâche",
+    "taskDescription": "Description de la tâche",
+    "optional": "Optionnel",
+    "project": "Projet",
+    "selectProject": "Sélectionner un projet",
+    "assignedTo": "Assigné à",
+    "selectMember": "Sélectionner un membre",
+    "dueDate": "Date d'échéance",
+    "pickDate": "Choisir une date",
+    "status": "Statut",
+    "selectStatus": "Sélectionner un statut",
+    "priority": "Priorité",
+    "selectPriority": "Sélectionner une priorité",
+    "createButton": "Créer la tâche",
+    "placeholder": {
+      "taskTitle": "Mise en place de la réponse aux inondations",
+      "taskDescription": "Décrire les objectifs et les étapes de cette tâche"
+    },
+    "errors": {
+      "titleRequired": "Le titre est requis",
+      "projectRequired": "Le projet est requis",
+      "statusRequired": "Le statut est requis",
+      "priorityRequired": "La priorité est requise",
+      "assignedToRequired": "La personne assignée est requise",
+      "dueDateRequired": "La date d'échéance est requise"
+    },
+    "toast": {
+      "success": "Tâche créée avec succès",
+      "error": "Une erreur s'est produite"
+    }
+  },
+  "editTask": {
+    "title": "Modifier la tâche",
+    "taskTitle": "Titre de la tâche",
+    "taskDescription": "Description de la tâche",
+    "assignedTo": "Assigné à",
+    "selectMember": "Sélectionner un membre",
+    "dueDate": "Date d'échéance",
+    "pickDate": "Choisir une date",
+    "status": "Statut",
+    "selectStatus": "Sélectionner un statut",
+    "priority": "Priorité",
+    "selectPriority": "Sélectionner une priorité",
+    "saveButton": "Enregistrer les modifications",
+    "unknown": "Inconnu",
+    "placeholder": {
+      "taskTitle": "Titre de la tâche",
+      "taskDescription": "Description"
+    },
+    "errors": {
+      "titleRequired": "Le titre est requis",
+      "assignedToRequired": "La personne assignée est requise",
+      "dueDateRequired": "Une date d'échéance est requise"
+    },
+    "toast": {
+      "success": "Tâche mise à jour avec succès",
+      "error": "Une erreur s'est produite"
+    }
+  },
+  "recentTasks": {
+    "noTask": "Aucune tâche créée pour le moment",
+    "due": "Échéance"
+  },
+  "taskTable": {
+    "filterTasks": "Filtrer les tâches...",
+    "status": "Statut",
+    "priority": "Priorité",
+    "assignedTo": "Assigné à",
+    "projects": "Projets",
+    "reset": "Réinitialiser",
+    "unknown": "Inconnu"
+  },
+  "dataTable": {
+    "sortAsc": "Asc",
+    "sortDesc": "Desc",
+    "hide": "Cacher",
+    "filterPlaceholder": "Filtrer {{title}}...",
+    "noResults": "Aucun résultat trouvé.",
+    "clearFilters": "Effacer les filtres",
+    "showingRows": "Affichage {{from}}-{{to}} sur {{total}} lignes",
+    "rowsPerPage": "Lignes par page",
+    "pageInfo": "Page {{current}} sur {{total}}",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "firstPage": "Aller à la première page",
+    "previousPage": "Aller à la page précédente",
+    "nextPage": "Aller à la page suivante",
+    "lastPage": "Aller à la dernière page",
+    "columns": "Colonnes",
+    "columnNames": {
+      "title": "Titre",
+      "status": "Statut",
+      "priority": "Priorité",
+      "assignedTo": "Assigné à",
+      "dueDate": "Date d'échéance"
+    }
+  },
+  "taskForm": {
+    "editTask": "Modifier la tâche",
+    "deleteTask": "Supprimer la tâche",
+    "deleteTaskConfirm": "Êtes-vous sûr de vouloir supprimer {{taskCode}} ?",
+    "delete": "Supprimer",
+    "cancel": "Annuler",
+    "successUpdate": "Tâche mise à jour avec succès",
+    "errorUpdate": "Erreur lors de la mise à jour de la tâche"
+  },
+  "dashboard": {
+  "workspaceOverview": "Aperçu de l'espace de travail",
+  "workspaceOverviewDescription": "Voici un aperçu de cet espace de travail !",
+  "newProject": "Nouveau projet",
+  "recentProjects": "Projets récents",
+  "recentTasks": "Tâches récentes",
+  "recentMembers": "Membres récents"
+}
+
+}

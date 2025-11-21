@@ -1,0 +1,282 @@
+{
+  "sidebar": {
+    "download_report": "Download Report",
+    "current_workspace": "Current Workspace",
+    "all_workspaces": "All Workspaces",
+    "logout": "Log out",
+    "generating": "Generating..."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "tasks": "Tasks",
+    "members": "Members",
+    "settings": "Settings",
+    "projects": "Projects"
+  },
+  "projects": {
+    "label": "Projects",
+    "success": "Project deleted successfully",
+    "error": "An error occurred",
+    "error_occurred": "Error occurred while fetching projects",
+    "no_projects": "There are no projects in this workspace yet.",
+    "create_project": "Create a project",
+    "view": "View Project",
+    "delete": "Delete Project",
+    "confirm_delete_title": "Delete Project",
+    "confirm_delete_description": "Are you sure you want to delete {{name}}? This action cannot be undone.",
+    "confirm_delete_button": "Delete",
+    "cancel": "Cancel",
+    "more": "More",
+    "loading": "Loading..."
+  },
+  "workspace": {
+    "label": "Workspaces",
+    "no_selected": "No Workspace selected",
+    "free": "Free",
+    "add": "Add workspace"
+    
+
+  },
+  "workspace_form": {
+    "title": "Set up your team workspace",
+    "description": "Organize your committees and response teams in dedicated workspaces",
+    "name_label": "Workspace name",
+    "name_placeholder": "Emergency Response Team",
+    "name_description": "This is the name of your committee or response team.",
+    "name_required": "Workspace name is required",
+    "description_label": "Workspace description",
+    "description_placeholder": "Describe your committee or team's role here",
+    "description_description": "Describe your workspace so your committee or team knows its purpose",
+    "optional": "Optional",
+    "create_button": "Create Workspace",
+    "error_title": "Error"
+  },
+  "edit_workspace_form": {
+    "title": "Edit Workspace",
+    "name_label": "Workspace name",
+    "name_placeholder": "Emergency Response Team",
+    "name_required": "Workspace name is required",
+    "description_label": "Workspace description",
+    "description_placeholder": "Describe your committee’s role here",
+    "description_optional": "Optional",
+    "update_button": "Update Workspace",
+    "error_title": "Error"
+  },
+  "analytics": {
+    "total_tasks": "Total Tasks",
+    "overdue_tasks": "Overdue Tasks",
+    "completed_tasks": "Completed Tasks"
+  },
+  "breadcrumb": {
+    "dashboard": "Dashboard",
+    "project": "Project",
+    "settings": "Settings",
+    "tasks": "Tasks",
+    "members": "Members"
+  },
+  "delete_workspace_form": {
+    "title": "Delete Workspace",
+    "description": "Deleting a workspace is permanent and cannot be undone. All associated data will be removed.",
+    "delete_button": "Delete Workspace",
+    "confirm_title": "Delete {{name}} Workspace",
+    "confirm_description": "Are you sure you want to delete? This action cannot be undone.",
+    "confirm_button": "Delete",
+    "cancel_button": "Cancel",
+    "error_title": "Error"
+  },
+  "members": {
+    "title": "Members",
+    "loading": "Loading...",
+    "no_roles": "No roles found.",
+    "role_select_placeholder": "Select new role...",
+    "admin_description": "Can view, create, edit tasks, projects and manage settings.",
+    "member_description": "Can view and edit only tasks created by them.",
+    "success_change_role": "Member's role changed successfully",
+    "error_change_role": "Error occurred while changing member's role",
+    "button_change_role": "Change Role"
+  },
+  "inviteMembersTitle": "Invite members to join you",
+  "inviteMembersDescription": "Anyone with an invite link can join this free workspace. You can also disable and create a new invite link for this workspace at any time.",
+  "copied": "Copied",
+  "inviteUrlCopied": "Invite URL copied to clipboard",
+  "link": "Link",
+  "joined": "Joined",
+  "unknownDate": "Unknown date",
+  "noMembers": "No members found in this workspace.",
+  "avatarAlt": "User avatar",
+  "projects_form": {
+    "create_title": "Create Project",
+    "create_description": "Organize and manage tasks, resources, and team collaboration",
+    "select_emoji": "Select Emoji",
+    "name_label": "Project title",
+    "name_placeholder": "Emergency",
+    "name_required": "Project title is required",
+    "description_label": "Project description",
+    "description_placeholder": "Project description",
+    "optional": "Optional",
+    "create_button": "Create",
+    "success_title": "Success",
+    "success_description": "Project created successfully",
+    "error_title": "Error"
+  },
+  "project_form": {
+    "create_title": "Create Project",
+    "create_description": "Organize and manage tasks, resources, and team collaboration",
+    "edit_title": "Edit Project",
+    "edit_description": "Update the project details to refine task management",
+    "select_emoji": "Select Emoji",
+    "name_label": "Project title",
+    "name_placeholder": "Emergency",
+    "name_required": "Project title is required",
+    "description_label": "Project description",
+    "description_placeholder": "Project description",
+    "optional": "Optional",
+    "create_button": "Create",
+    "update_button": "Update",
+    "success_create": "Project created successfully",
+    "success_update": "Project updated successfully",
+    "error_create": "Error while creating project",
+    "error_update": "Error while updating project"
+  },
+  "editProjectForm": {
+    "header": "Edit Project",
+    "description": "Update the project details to refine task management",
+    "select_emoji": "Select Emoji",
+    "project_title": "Project title",
+    "project_title_placeholder": "Enter project title",
+    "project_description": "Project description",
+    "project_description_placeholder": "Enter project description",
+    "optional": "Optional",
+    "update_button": "Update",
+    "success_title": "Success",
+    "error_title": "Error",
+    "project_title_required": "Project title is required"
+  },
+  "projectAnalytics": {
+    "totalTasks": "Total Project Tasks",
+    "overdueTasks": "Overdue Project Tasks",
+    "completedTasks": "Completed Project Tasks"
+  },
+  "recentProjects": {
+    "noProjects": "No project created yet",
+    "createdBy": "Created by"
+  },
+  "createTask": {
+    "title": "Create Task",
+    "subtitle": "Organize tasks, assign team members, and manage disaster response projects.",
+    "taskTitle": "Task title",
+    "taskDescription": "Task description",
+    "optional": "Optional",
+    "project": "Project",
+    "selectProject": "Select a project",
+    "assignedTo": "Assigned To",
+    "selectMember": "Select a team member",
+    "dueDate": "Due Date",
+    "pickDate": "Pick a date",
+    "status": "Status",
+    "selectStatus": "Select a status",
+    "priority": "Priority",
+    "selectPriority": "Select a priority",
+    "createButton": "Create Task",
+    "placeholder": {
+      "taskTitle": "Flood Response Setup",
+      "taskDescription": "Describe objectives and steps for this task"
+    },
+    "errors": {
+      "titleRequired": "Title is required",
+      "projectRequired": "Project is required",
+      "statusRequired": "Status is required",
+      "priorityRequired": "Priority is required",
+      "assignedToRequired": "AssignedTo is required",
+      "dueDateRequired": "Due date is required"
+    },
+    "toast": {
+      "success": "Task created successfully",
+      "error": "An error occurred"
+    }
+  },
+  "editTask": {
+    "title": "Edit Task",
+    "taskTitle": "Task Title",
+    "taskDescription": "Task Description",
+    "assignedTo": "Assigned To",
+    "selectMember": "Select an assignee",
+    "dueDate": "Due Date",
+    "pickDate": "Pick a date",
+    "status": "Status",
+    "selectStatus": "Select status",
+    "priority": "Priority",
+    "selectPriority": "Select priority",
+    "saveButton": "Save Changes",
+    "unknown": "Unknown",
+    "placeholder": {
+      "taskTitle": "Task title",
+      "taskDescription": "Description"
+    },
+    "errors": {
+      "titleRequired": "Title is required",
+      "assignedToRequired": "AssignedTo is required",
+      "dueDateRequired": "A due date is required."
+    },
+    "toast": {
+      "success": "Task updated successfully",
+      "error": "An error occurred"
+    }
+  },
+  "recentTasks": {
+    "noTask": "No Task created yet",
+    "due": "Due"
+  },
+  "taskTable": {
+    "filterTasks": "Filter tasks...",
+    "status": "Status",
+    "priority": "Priority",
+    "assignedTo": "Assigned To",
+    "projects": "Projects",
+    "reset": "Reset",
+    "unknown": "Unknown"
+  },
+  "dataTable": {
+    "sortAsc": "Asc",
+    "sortDesc": "Desc",
+    "hide": "Hide",
+    "filterPlaceholder": "Filtrer {{title}}...",
+    "noResults": "Aucun résultat trouvé.",
+    "clearFilters": "Effacer les filtres",
+    "showingRows": "Showing {{from}}-{{to}} of {{total}} rows",
+    "rowsPerPage": "Rows per page",
+    "pageInfo": "Page {{current}} of {{total}}",
+    "previous": "Previous",
+    "next": "Next",
+    "firstPage": "Go to first page",
+    "previousPage": "Go to previous page",
+    "nextPage": "Go to next page",
+    "lastPage": "Go to last page",
+    "columns": "Columns",
+    "columnNames": {
+      "title": "Title",
+      "status": "Status",
+      "priority": "Priority",
+      "assignedTo": "Assigned To",
+      "dueDate": "Due Date"
+    }
+  
+  },
+  "taskForm": {
+    "editTask": "Edit Task",
+    "deleteTask": "Delete Task",
+    "deleteTaskConfirm": "Are you sure you want to delete {{taskCode}}?",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "successUpdate": "Task updated successfully",
+    "errorUpdate": "Error updating task"
+  },
+  "dashboard": {
+  "workspaceOverview": "Workspace Overview",
+  "workspaceOverviewDescription": "Here’s an overview for this workspace!",
+  "newProject": "New Project",
+  "recentProjects": "Recent Projects",
+  "recentTasks": "Recent Tasks",
+  "recentMembers": "Recent Members"
+}
+}
